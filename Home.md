@@ -26,6 +26,7 @@ Because this is a public repository, you can simply sign into your existing acco
 
 ### Creating a Github issue
 template
+
 assigning the Project tag
 
 ### Commenting on requests
