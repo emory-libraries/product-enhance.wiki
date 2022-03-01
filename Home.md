@@ -1,15 +1,22 @@
 Welcome to the product-enhance wiki!
 
-Table of Contents: 
+## Table of Contents: 
 
-About this repository
+### Terminology
+* GitHub
+* Repository
+* Issue
+* Enhancement Request
+* Bug
 
-How to submit enhancement requests
+### About this Repository
 
-Signing up for a GitHub account
+### How to submit enhancement requests
 
-Creating a Github issue
+### Signing up for a GitHub account
 
-Commenting on requests
+### Creating a Github issue
 
-Monitoring the status of a request
+### Commenting on requests
+
+### Monitoring the status of a request
