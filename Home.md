@@ -37,11 +37,15 @@ Add a title for your request.
 
 Review the information in the template and edit the starter text to provide your responses.
 
-Using the GitHub editor, you can add basic formatting and links to your text. You can also drag and drop screenshots directly into the text area. Learn more about using the GitHub editor here.
+Using the GitHub editor toolbar, you can add basic formatting and links to your text. GitHub uses Markdown for basic formatting. You can switch between Write and Preview tabs to preview your entries before you save your changes. 
+<img width="801" alt="Screen Shot 2022-03-01 at 2 08 18 PM" src="https://user-images.githubusercontent.com/13855987/156232899-1365ae49-cbc2-402d-bde8-b37d0f07c96b.png">
+
+Note: you can also drag and drop screenshots directly into the text area. 
 
 When you have entered the information for your feature request, look at the right sidebar and click on Projects. 
 
 Click on **Enhancement Requests** to select it. This will assign your submission to the correct queue for review.
+
 <img width="299" alt="Screen Shot 2022-03-01 at 1 51 27 PM" src="https://user-images.githubusercontent.com/13855987/156230638-ae71b427-a984-4f75-a585-3a9c65f4378d.png">
 
 Finally, click **Submit new issue** to submit your request.
@@ -49,6 +53,13 @@ Finally, click **Submit new issue** to submit your request.
 <img width="549" alt="Screen Shot 2022-03-01 at 1 52 27 PM" src="https://user-images.githubusercontent.com/13855987/156230761-56f4da19-9303-4614-b6b8-0a633b42a034.png">
 
 When your request has been created, you will see a numeric ID for your new issue. The issue number is also part of the URL for your ticket. To link to your request, you can copy and paste the URL from your browser for the issue: the unique URL will remain persistent for your request.
+
+### Editing your requests
+If you need to make changes after you've submitted your request, navigate back to your issue. Click on the ... icon at the right of the description and select **Edit**. Make your changes and then select **Update comment**.
+
+<img width="798" alt="Screen Shot 2022-03-01 at 2 07 59 PM" src="https://user-images.githubusercontent.com/13855987/156233319-8395d947-1f9f-47ca-b321-c771df6ce8f1.png">
+
+You can edit the Title of your request by typing in the new text and clicking **Save**.
 
 ### Commenting on requests
 
