@@ -23,12 +23,33 @@ If you do not want to create a GitHub account, you can still view the enhancemen
 
 **Already a GitHub User?**
 
-Because this is a public repository, you can simply sign into your existing account and create a new issue in this repository. You do not have to be a contributor or committer to submit enhancement requests.
+Because this is a public repository, you can simply sign into your existing account and create a new issue in this repository. You do not have to be a contributor or committer to submit enhancement requests. As a GitHub user, you can also add comments to other users' enhancement requests. 
 
-### Creating a Github issue
-template
+### Creating a a new enhancement request (aka Github "issue")
 
-assigning the Project tag
+Go to the [Issues](https://github.com/emory-libraries/product-enhance/issues) section of the repository and click **New Issue**.
+
+<img width="886" alt="Screen Shot 2022-03-01 at 1 43 22 PM" src="https://user-images.githubusercontent.com/13855987/156229632-656e165d-1cbe-45bc-95f9-74b190a96c00.png">
+
+Next to Feature Request, click on **Get started**.
+<img width="887" alt="Screen Shot 2022-03-01 at 1 44 47 PM" src="https://user-images.githubusercontent.com/13855987/156229903-4efa1aca-ee9f-443f-9054-57af98003560.png">
+
+Add a title for your request.
+
+Review the information in the template and edit the starter text to provide your responses.
+
+Using the GitHub editor, you can add basic formatting and links to your text. You can also drag and drop screenshots directly into the text area. Learn more about using the GitHub editor here.
+
+When you have entered the information for your feature request, look at the right sidebar and click on Projects. 
+
+Click on **Enhancement Requests** to select it. This will assign your submission to the correct queue for review.
+<img width="299" alt="Screen Shot 2022-03-01 at 1 51 27 PM" src="https://user-images.githubusercontent.com/13855987/156230638-ae71b427-a984-4f75-a585-3a9c65f4378d.png">
+
+Finally, click **Submit new issue** to submit your request.
+
+<img width="549" alt="Screen Shot 2022-03-01 at 1 52 27 PM" src="https://user-images.githubusercontent.com/13855987/156230761-56f4da19-9303-4614-b6b8-0a633b42a034.png">
+
+When your request has been created, you will see a numeric ID for your new issue. The issue number is also part of the URL for your ticket. You can copy and paste the URL from your browser for the issue; the unique URL will remain persistent for your request.
 
 ### Commenting on requests
 
