@@ -1,12 +1,12 @@
 Welcome to the product-enhance wiki!
 
 ## Terminology
-* GitHub
-* GitHub Repository
-* GitHub Project (aka "Board")
-* GitHub Issue
-* Enhancement Request (aka "Feature Request" or "Issue")
-* Bug
+* **GitHub**: a web-based platform that manages code, version control, and other aspects of software development
+* **GitHub Repository**: a repository of assets (code, documentation or work requests) for a specific software product
+* **GitHub Project (aka "Board")**: a visual project board that displays related issues in status columns and provides a project management-like interface for reviewing work in progress
+* **GitHub Issue**: a specific request or task that can be assigned, managed and monitored for a Project
+* **Enhancement Request (aka "Feature Request")**:a request for new functionality or a change to existing functionality, submitted in the form of an Issue 
+* **Bug**: a reproducible incident where the product is no longer functioning as it did previously
 
 ## About this Repository
 This GitHub repository is dedicated solely to receiving, reviewing, and monitoring enhancement requests submitted by product users. LTDS provides this information to enable greater insight into the product development process.
