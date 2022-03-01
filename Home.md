@@ -4,8 +4,9 @@ Welcome to the product-enhance wiki!
 
 ### Terminology
 * GitHub
-* Repository
-* Issue
+* GitHub Repository
+* GitHub Issue
+* GitHub Project
 * Enhancement Request
 * Bug
 
