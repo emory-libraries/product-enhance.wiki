@@ -9,14 +9,14 @@ Welcome to the product-enhance wiki!
 * **Bug**: a reproducible incident where the a feature in the product is no longer functioning as it did previously
 
 ## About this Repository
-This GitHub repository is dedicated solely to receiving, reviewing, and monitoring enhancement requests submitted by product users. LTDS provides this information to enable greater insight into the product development process.
+This GitHub repository is dedicated solely to receiving, reviewing, and monitoring enhancement requests submitted by product users. LTDS provides this information in a freely accessible platform to enable greater insight into the product development process.
 
 ## How to submit enhancement requests
 
 ### GitHub Accounts
 **Don't Have a GitHub Account?**
 
-Sign up instructions:
+You can [sign up](https://github.com/join) for a free personal account here.
 
 If you do not want to create a GitHub account, you can still view the enhancement requests that others have submitted. Please note that if you don't have an account, you can't submit or comment.  
 
