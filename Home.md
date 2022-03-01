@@ -1,5 +1,7 @@
 Welcome to the product-enhance wiki!
 
+Table of Contents: 
+
 About this repository
 
 How to submit enhancement requests
