@@ -13,7 +13,7 @@ Welcome to the product-enhance wiki!
 
 ### How to submit enhancement requests
 
-### Signing up for a GitHub account
+### GitHub Accounts
 **Don't Have a GitHub Account?**
 
 Sign up instructions:
