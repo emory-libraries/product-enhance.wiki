@@ -1,7 +1,5 @@
 Welcome to the product-enhance wiki!
 
-## Table of Contents: 
-
 ## Terminology
 * GitHub
 * GitHub Repository
