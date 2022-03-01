@@ -2,17 +2,18 @@ Welcome to the product-enhance wiki!
 
 ## Table of Contents: 
 
-### Terminology
+## Terminology
 * GitHub
 * GitHub Repository
+* GitHub Project (aka "Board")
 * GitHub Issue
-* GitHub Project
-* Enhancement Request
+* Enhancement Request (aka "Feature Request" or "Issue")
 * Bug
 
-### About this Repository
+## About this Repository
+This GitHub repository is dedicated solely to receiving, reviewing, and monitoring enhancement requests submitted by product users. LTDS provides this information to enable greater insight into the product development process.
 
-### How to submit enhancement requests
+## How to submit enhancement requests
 
 ### GitHub Accounts
 **Don't Have a GitHub Account?**
@@ -49,11 +50,11 @@ Finally, click **Submit new issue** to submit your request.
 
 <img width="549" alt="Screen Shot 2022-03-01 at 1 52 27 PM" src="https://user-images.githubusercontent.com/13855987/156230761-56f4da19-9303-4614-b6b8-0a633b42a034.png">
 
-When your request has been created, you will see a numeric ID for your new issue. The issue number is also part of the URL for your ticket. You can copy and paste the URL from your browser for the issue; the unique URL will remain persistent for your request.
+When your request has been created, you will see a numeric ID for your new issue. The issue number is also part of the URL for your ticket. To link to your request, you can copy and paste the URL from your browser for the issue: the unique URL will remain persistent for your request.
 
 ### Commenting on requests
 
 ### Monitoring the status of a request
-Notifications
+Enabling Notifications: https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications
 
-Board columns
+Project Board Columns
