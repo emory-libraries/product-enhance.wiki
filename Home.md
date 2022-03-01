@@ -32,3 +32,6 @@ assigning the Project tag
 ### Commenting on requests
 
 ### Monitoring the status of a request
+Notifications
+
+Board columns
