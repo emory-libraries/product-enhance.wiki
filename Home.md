@@ -14,13 +14,14 @@ Welcome to the product-enhance wiki!
 ### How to submit enhancement requests
 
 ### Signing up for a GitHub account
-**If you are not a GitHub user:**
+**Don't Have a GitHub Account?**
 
 Sign up instructions:
 
-If you do not want to create a GitHub account, you can still view the enhancement requests that others have submitted. If you don't have an account, you can't submit or comment.  
+If you do not want to create a GitHub account, you can still view the enhancement requests that others have submitted. Please note that if you don't have an account, you can't submit or comment.  
 
-**If you already have a GitHub account**, you can sign into your existing account and create a new issue using this repository. You do not have to be a contributor or committer to submit requests.
+**Already a GitHub User?**
+Because this is a public repository, you can simply sign into your existing account and create a new issue in this repository. You do not have to be a contributor or committer to submit enhancement requests.
 
 ### Creating a Github issue
 template
