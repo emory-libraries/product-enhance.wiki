@@ -1,4 +1,4 @@
-Welcome to the product-enhance wiki!
+Welcome to the Library Search Enhancements Requests wiki!
 
 ## Terminology
 * **GitHub**: a web-based platform that manages code, version control, and other aspects of software development
