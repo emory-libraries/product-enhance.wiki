@@ -64,6 +64,10 @@ You can edit the Title of your request by typing in the new text and clicking **
 ### Commenting on requests
 
 ### Monitoring the status of a request
-Enabling Notifications: https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications
+
+If you are interested in receiving email updates about a request you or someone else submitted, as a GitHub user you can subscribe for email updates. Go to the issue full details, and look at the Notifications option in the right-hand column. Click Subscribe.
+<img width="317" alt="Screen Shot 2022-03-21 at 3 54 48 PM" src="https://user-images.githubusercontent.com/13855987/159354166-7bdde024-7189-475b-948e-729000545b02.png">
+
+[Learn more about enabling notifications here](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications).
 
 Project Board Columns
