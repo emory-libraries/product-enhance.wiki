@@ -21,7 +21,7 @@ This GitHub repository is dedicated solely to receiving, reviewing, and monitori
 
 You can [sign up](https://github.com/join) for a free personal account here.
 
-If you do not want to create a GitHub account, you can still view the enhancement requests that others have submitted. Please note that if you don't have an account, you can't submit or comment.  
+If you do not want to create a GitHub account, you can still view the enhancement requests that others have submitted. Please note that if you don't have an account, you can't submit requests directly through GitHub, comment, or subscribe to notifications. We are working to develop an email-based method for users to submit requests outside of GitHub. 
 
 **Already a GitHub User?**
 
@@ -34,14 +34,18 @@ Go to the [Issues](https://github.com/emory-libraries/product-enhance/issues) se
 <img width="886" alt="Screen Shot 2022-03-01 at 1 43 22 PM" src="https://user-images.githubusercontent.com/13855987/156229632-656e165d-1cbe-45bc-95f9-74b190a96c00.png">
 
 Next to Feature Request, click on **Get started**.
+
 <img width="887" alt="Screen Shot 2022-03-01 at 1 44 47 PM" src="https://user-images.githubusercontent.com/13855987/156229903-4efa1aca-ee9f-443f-9054-57af98003560.png">
 
 Add a title for your request.
 
 Review the information in the template and edit the starter text to provide your responses.
 
-Using the GitHub editor toolbar, you can add basic formatting and links to your text. GitHub uses Markdown for basic formatting. You can switch between Write and Preview tabs to preview your entries before you save your changes. 
+Using the GitHub editor toolbar, you can add basic formatting and links to your text. [Learn more about additional formatting options here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). You can switch between Write and Preview tabs to preview your entries before you save your changes.
+
+
 <img width="801" alt="Screen Shot 2022-03-01 at 2 08 18 PM" src="https://user-images.githubusercontent.com/13855987/156232899-1365ae49-cbc2-402d-bde8-b37d0f07c96b.png">
+
 
 Note: you can also drag and drop screenshots directly into the text area. 
 
@@ -64,17 +68,10 @@ If you need to make changes after you've submitted your request, navigate back t
 
 You can edit the Title of your request by typing in the new text and clicking **Save**.
 
-### Commenting on requests
 
 ### Monitoring the status of a request
 
-If you are interested in receiving email updates about a request you or someone else submitted, as a GitHub user you can subscribe for email updates. Go to the issue full details, and look at the Notifications option in the right-hand column. Click **Subscribe**.
-
-<img width="316" alt="Screen Shot 2022-03-21 at 3 54 48 PM" src="https://user-images.githubusercontent.com/13855987/159354956-085a971c-704c-45d6-a51b-7c735e5d0e68.png">
-
-[Learn more about enabling notifications here](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications).
-
-Project Board Columns:
+**Project Board Columns:**
 
 You can see the status of a request by looking at the column where it is located on the Project Board.
 
@@ -87,3 +84,22 @@ You can see the status of a request by looking at the column where it is located
 **Prioritized:** issues in this column have been prioritized to implement. Their labels and comments will indicate a projected timeframe for implementation. They will either be addressed as part of ongoing product maintenance or a longer term Libraries Roadmap project.
 
 **Completed:** issues in this column have been implemented.
+
+**Email Notifications**
+
+If you are interested in receiving email updates about a request you or someone else submitted, as a GitHub user you can subscribe for email updates. Go to the issue full details, and look at the Notifications option in the right-hand column. Click **Subscribe**.
+
+<img width="316" alt="Screen Shot 2022-03-21 at 3 54 48 PM" src="https://user-images.githubusercontent.com/13855987/159354956-085a971c-704c-45d6-a51b-7c735e5d0e68.png">
+
+[Learn more about enabling notifications here](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications).
+
+### Commenting on requests
+
+If you have a GitHub account, you can add comments to existing enhancement requests by viewing the issue details, and adding a comment after the description. You can also add emojis to others' comments.
+
+NOTE: if you are adding a comment to a request you submitted, **be careful not to click the Close button**, because this will mark the request as completed. 
+
+<img width="922" alt="Screen Shot 2022-03-22 at 8 46 50 AM" src="https://user-images.githubusercontent.com/13855987/159485436-7b45dde6-aaad-4d9a-8090-6daabef8a27f.png">
+
+
+
